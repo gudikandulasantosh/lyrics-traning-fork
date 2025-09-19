@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrics Trainer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="lyrics-display">
+            <h1>Lyrics Trainer</h1>
+            <div class="current-line" id="currentLine">
+                Load lyrics to get started
+            </div>
+            <div class="progress" id="progress">
+                <span id="lineNumber">0</span> of <span id="totalLines">0</span>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="prevBtn" disabled>Previous</button>
+            <button id="playBtn">Play</button>
+            <button id="nextBtn" disabled>Next</button>
+        </div>
+
+        <div class="file-input">
+            <label for="lyricsFile">Load lyrics file:</label>
+            <input type="file" id="lyricsFile" accept=".txt">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
